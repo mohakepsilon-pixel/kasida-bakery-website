@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0e6">
+  <meta name="description" content="Kasida is an artisanal bakery and café. Explore the menu or plan a visit.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kasida | Bakery &amp; Café</title>
+  <link rel="icon" type="image/png" href="assets/kasida-logo.png">
+  <link rel="preload" href="assets/bakery-coffee.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Kasida home">
+        <img src="assets/kasida-logo.png" alt="" width="100" height="100">
+        <span>Kasida</span>
+      </a>
+      <nav id="primary-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#menu">On the table</a>
+        <a href="#full-menu">Menu</a>
+        <a href="#story">The bakery</a>
+        <a class="nav-visit" href="#visit">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <nav class="order-tabs" aria-label="Order online">
+          <a href="https://www.swiggy.com/city/roorkee/kasida-iit-roorkee-rest1027985" target="_blank" rel="noopener noreferrer" aria-label="Kasida on Swiggy (opens in a new tab)" title="Swiggy">
+            <img src="assets/swiggy-icon.png" alt="" width="144" height="144">
+          </a>
+          <a href="https://www.zomato.com/roorkee/kasida-roorkee-locality/order" target="_blank" rel="noopener noreferrer" aria-label="Kasida on Zomato (opens in a new tab)" title="Zomato">
+            <img src="assets/zomato-icon.png" alt="" width="144" height="144">
+          </a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="hero-title" tabindex="-1">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title">Coffee &amp;<br><em>fresh bakes</em></h1>
+          <p class="hero-description">Stay for a coffee and a croissant, or pick up a loaf of sourdough and something sweet to take home.</p>
+          <div class="actions">
+            <a class="button" href="#full-menu">Explore the menu</a>
+            <a class="text-link" href="#visit">Plan your visit</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/bakery-coffee.webp" alt="Cappuccino in a ceramic cup beside roasted coffee beans" width="960" height="1200" fetchpriority="high">
+          <figcaption>Illustrative photography</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="table-section" id="menu" aria-labelledby="table-title" tabindex="-1">
+      <div class="shell table-spread">
+        <div class="table-intro">
+          <h2 id="table-title">On the <em>table</em></h2>
+          <p>Try the mushroom Danish if you’re in the mood for something savoury. For a sweeter afternoon, pair a cappuccino with blueberry cheesecake.</p>
+          <a class="text-link" href="#full-menu">See bakery, desserts and coffee</a>
+        </div>
+        <figure class="table-photo">
+          <img src="assets/bakery-apple-cake.webp" alt="A slice of cake with a golden crumb on a ceramic plate" width="960" height="1200" loading="lazy" decoding="async">
+          <figcaption>Illustrative photography</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="full-menu" id="full-menu" aria-labelledby="full-menu-title" tabindex="-1">
+      <div class="shell">
+        <div class="menu-intro">
+          <h2 id="full-menu-title">The <em>menu</em></h2>
+          <div class="menu-links">
+            <a class="text-link" href="https://www.swiggy.com/city/roorkee/kasida-iit-roorkee-rest1027985" target="_blank" rel="noopener noreferrer">View on Swiggy</a>
+            <a class="text-link" href="https://www.zomato.com/roorkee/kasida-roorkee-locality/order" target="_blank" rel="noopener noreferrer">View on Zomato</a>
+          </div>
+        </div>
+        <p class="menu-description">A selection from Kasida’s ordering menus. See the listings for current prices and availability.</p>
+        <div class="menu-groups">
+          <section aria-labelledby="bakery-list-title">
+            <h3 id="bakery-list-title">Bakery</h3>
+            <ul role="list">
+              <li>Butter Plain Croissant</li>
+              <li>Flaxseed Sourdough Bread</li>
+              <li>Creamy Mushroom Danish</li>
+              <li>Tiramisu Danish</li>
+            </ul>
+          </section>
+          <section aria-labelledby="desserts-list-title">
+            <h3 id="desserts-list-title">Desserts</h3>
+            <ul role="list">
+              <li>Signature Blueberry Cheesecake</li>
+              <li>Ispahan</li>
+              <li>Fudge Brownie Tub</li>
+              <li>Black Forest Bento</li>
+            </ul>
+          </section>
+          <section aria-labelledby="coffee-list-title">
+            <h3 id="coffee-list-title">Coffee</h3>
+            <ul role="list">
+              <li>Cappuccino</li>
+              <li>Espresso</li>
+              <li>Mocha</li>
+              <li>Pourover</li>
+              <li>Vietnamese Coffee</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title" tabindex="-1">
+      <div class="shell story-layout">
+        <h2 id="story-title">The <em>bakery</em></h2>
+        <div class="story-copy">
+          <p>Kasida brings an artisanal bakery and a café together on IIT Road. The bakery makes breads, pastries and desserts, with a café for anyone who wants to sit down over a coffee.</p>
+          <a class="text-link" href="https://www.linkedin.com/company/kasidacafe" target="_blank" rel="noopener noreferrer">More about Kasida</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title" tabindex="-1">
+      <div class="shell visit-layout">
+        <h2 id="visit-title">Visit the <em>café</em></h2>
+        <div class="visit-copy">
+          <div class="visit-details">
+            <div><h3>Find us</h3><address>77/2, IIT Road, above Karishma Boutique<br>Roorkee, Uttarakhand 247667</address></div>
+            <div><h3>Hours</h3><p>Call to confirm today’s hours.</p></div>
+          </div>
+          <div class="actions">
+            <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=29.8732620000%2C77.8943100000" target="_blank" rel="noopener noreferrer">Get directions</a>
+            <a class="text-link" href="tel:+916397463011">Call the café</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Kasida · IIMBx Website Development coursework preview</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
