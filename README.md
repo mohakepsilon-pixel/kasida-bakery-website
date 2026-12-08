@@ -2,6 +2,8 @@
 
 Static website for the IIMBx Website Development project. Open `index.html` to preview it locally. [Live site](https://mohakepsilon-pixel.github.io/kasida-bakery-website/)
 
+Use the Food, Drinks and Specials tabs to move through the menu. The page picker and Enlarge controls work with the text and support keyboard navigation. For current prices, availability and specials, use the ordering links.
+
 ## Sources
 
 - Menu item names and ordering links. [Swiggy](https://www.swiggy.com/city/roorkee/kasida-iit-roorkee-rest1027985) · [Zomato](https://www.zomato.com/roorkee/kasida-roorkee-locality/order)

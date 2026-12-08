@@ -1,0 +1,312 @@
+.menu-document {
+  width: min(100%, 52rem);
+  margin-inline: auto;
+  display: flow-root;
+  margin-block-start: clamp(1.6rem, 3vw, 2.5rem);
+  overflow-anchor: none;
+}
+
+.menu-document-controls {
+  position: sticky;
+  top: var(--sticky-header-size, var(--nav-height, 0px));
+  z-index: 1;
+  color: var(--ink, #32251f);
+  background: var(--paper, #f6f0e6);
+  border-block: 1px solid var(--line, #cfbfad);
+  margin-block-end: clamp(1rem, 3vw, 2rem);
+}
+
+.menu-document-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(.45rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--line, #cfbfad);
+}
+
+.menu-document-tabs button {
+  min-height: 3.15rem;
+  padding: .6rem .45rem .45rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--muted, #5e5143);
+  cursor: pointer;
+  font: 650 .96rem/1.2 var(--body, system-ui);
+}
+
+.menu-document-tabs button:is(:hover, [aria-selected="true"]) {
+  color: var(--wine-deep, #422b24);
+}
+
+.menu-document-tabs button[aria-selected="true"] {
+  border-color: var(--wine, #653b31);
+}
+
+.menu-document-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  padding: .85rem clamp(0rem, 2vw, 1.25rem);
+}
+
+.menu-document-pagination {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  max-width: 100%;
+}
+
+.menu-document-pagination label { min-width: 0; }
+
+.menu-document-pagination :is(button, select),
+.menu-document-enlarge,
+.menu-preview button {
+  min-height: 2.75rem;
+  padding: .55rem .7rem;
+  border: 1px solid var(--line, #cfbfad);
+  color: var(--wine-deep, #422b24);
+  background: transparent;
+  font: 600 .85rem/1.2 var(--body, system-ui);
+}
+
+.menu-document-step-symbol {
+  display: none;
+}
+
+.menu-document-pagination select {
+  width: 100%;
+  max-width: clamp(17.5rem, 36vw, 30rem);
+  font-size: 1rem;
+}
+
+.menu-document-pagination :is(button, select):enabled,
+.menu-preview button:enabled,
+.menu-document-enlarge {
+  cursor: pointer;
+}
+
+.menu-document-pagination button:enabled:hover,
+.menu-preview button:enabled:hover,
+.menu-document-enlarge:hover {
+  border-color: var(--wine, #653b31);
+  background: var(--linen, #ebe1d2);
+}
+
+.menu-document-pagination button:disabled,
+.menu-preview button:disabled {
+  opacity: .45;
+}
+
+.menu-document-enlarge {
+  border-color: var(--wine, #653b31);
+}
+
+#menu-pages .menu-page {
+  margin: 0 auto clamp(1rem, 3vw, 2.25rem);
+  max-width: 52rem;
+}
+
+#menu-pages [role="tabpanel"] {
+  scroll-margin-block-start: 8.5rem;
+}
+
+#menu-pages .menu-page[hidden],
+#menu-pages [role="tabpanel"][hidden] {
+  display: none;
+}
+
+.menu-sheet {
+  padding: clamp(1rem, 3.5vw, 2.6rem);
+  border: 1px solid var(--line, #cfbfad);
+  background: #fcf7ee;
+  overflow-wrap: anywhere;
+}
+
+.menu-sheet h3 {
+  margin-block-end: .35em;
+  color: var(--wine-deep, #422b24);
+  font-size: 2em;
+  line-height: 1.04;
+}
+
+.menu-sheet ul[role="list"] {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line, #cfbfad);
+}
+
+.menu-sheet li {
+  padding-block: .55em;
+  border-bottom: 1px solid var(--line, #cfbfad);
+}
+
+.menu-sheet-links {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .5em 1.1em;
+  margin-block-start: .8em;
+}
+
+.menu-sheet-links .text-link {
+  font-size: 1em;
+}
+
+.menu-document-sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.menu-preview {
+  width: min(58rem, calc(100% - 2rem));
+  height: min(52rem, calc(100vh - 2rem));
+  height: min(52rem, calc(100dvh - 2rem));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line, #cfbfad);
+  background: var(--paper, #f6f0e6);
+  color: var(--ink, #32251f);
+}
+
+.menu-preview[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.menu-preview::backdrop {
+  background: #241810bd;
+}
+
+html:has(.menu-preview[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.menu-preview-header {
+  display: grid;
+  gap: .5rem;
+  padding: .7rem clamp(.75rem, 2vw, 1.3rem);
+  border-bottom: 1px solid var(--line, #cfbfad);
+}
+
+.menu-preview-heading,
+.menu-preview-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+}
+
+.menu-preview-heading h3 {
+  color: var(--wine-deep, #422b24);
+  font-size: clamp(1.45rem, 3.7vw, 2.25rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.menu-preview-tools [role="group"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.menu-preview button {
+  min-width: 2.75rem;
+}
+
+.menu-preview-scale {
+  color: var(--muted, #5e5143);
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.menu-preview-viewport {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: .65rem;
+  background: var(--linen, #ebe1d2);
+  font-size: calc(1rem * var(--menu-preview-zoom, 1));
+}
+
+.menu-preview-viewport:focus-visible {
+  outline-offset: -4px;
+}
+
+@media (max-width: 38rem) {
+  .menu-document-tabs button {
+    min-height: 2.75rem;
+  }
+
+  .menu-document-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .5rem;
+    padding: .55rem 0;
+  }
+
+  .menu-document-pagination {
+    display: grid;
+    width: 100%;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .menu-document-pagination button {
+    width: 2.75rem;
+    padding-inline: 0;
+  }
+
+  .menu-document-step-word {
+    display: none;
+  }
+
+  .menu-document-step-symbol {
+    display: inline;
+    font-size: 1.45rem;
+    line-height: 1;
+  }
+
+  .menu-document-pagination select {
+    max-width: 100%;
+    padding-inline: .4rem;
+  }
+
+  .menu-preview {
+    width: calc(100% - .65rem);
+    height: calc(100vh - .65rem);
+    height: calc(100dvh - .65rem);
+  }
+}
+
+@media (max-width: 22rem) {
+  .menu-document-pagination {
+    gap: .25rem;
+  }
+
+  .menu-document-enlarge {
+    padding-inline: .5rem;
+  }
+}
+
+@media (max-height: 31.25rem) {
+  .menu-document-controls {
+    position: static;
+  }
+
+  #menu-pages [role="tabpanel"] {
+    scroll-margin-block-start: 0;
+  }
+}
